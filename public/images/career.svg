@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 600" width="1600" height="600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="cg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2f5649"/>
+      <stop offset="1" stop-color="#4f8275"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="600" fill="url(#cg)"/>
+  <circle cx="1200" cy="200" r="260" fill="#e4edb6" opacity="0.10"/>
+  <circle cx="1380" cy="450" r="180" fill="#ffffff" opacity="0.05"/>
+  <!-- caregivers row -->
+  <g opacity="0.92">
+    <circle cx="1050" cy="240" r="70" fill="#e4edb6"/>
+    <path d="M970 480c0-60 36-110 80-110s80 50 80 110z" fill="#e4edb6"/>
+  </g>
+  <g opacity="0.85">
+    <circle cx="1250" cy="260" r="62" fill="#ffffff"/>
+    <path d="M1180 480c0-54 32-100 70-100s70 46 70 100z" fill="#ffffff"/>
+  </g>
+  <g opacity="0.8">
+    <circle cx="1430" cy="250" r="58" fill="#e4edb6"/>
+    <path d="M1360 480c0-50 30-94 70-94s70 44 70 94z" fill="#e4edb6"/>
+  </g>
+  <!-- heart -->
+  <path d="M1150 200c-18-22-50-13-50 16 0 24 50 48 50 48s50-24 50-48c0-29-32-38-50-16z" fill="#ffffff" opacity="0.3"/>
+  <text x="80" y="560" fill="#e4edb6" opacity="0.35" font-family="Poppins, sans-serif" font-size="22" font-weight="700">Join our team of dedicated caregivers</text>
+</svg>

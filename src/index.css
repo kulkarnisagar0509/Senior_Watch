@@ -1,0 +1,156 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --header-height: 80px;
+    --header-height-scrolled: 64px;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    @apply bg-bg-white font-body text-ink antialiased;
+    margin: 0;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5 {
+    @apply font-heading text-ink;
+  }
+
+  /* Premium scrollbar */
+  ::-webkit-scrollbar {
+    width: 11px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #f3f6ea;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #b9c87f;
+    border-radius: 9999px;
+    border: 3px solid #f3f6ea;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #3d6a5c;
+  }
+
+  ::selection {
+    background: #e4edb6;
+    color: #244640;
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-8xl px-5 sm:px-8 lg:px-12;
+  }
+
+  .focus-ring {
+    @apply outline-none focus-visible:ring-2 focus-visible:ring-secondary focus-visible:ring-offset-2 focus-visible:ring-offset-white;
+  }
+
+  /* Eyebrow label */
+  .eyebrow {
+    @apply inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em] text-secondary;
+  }
+
+  /* Glassmorphism card */
+  .glass {
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(16px) saturate(140%);
+    -webkit-backdrop-filter: blur(16px) saturate(140%);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+  }
+
+  /* Premium layered card */
+  .card-premium {
+    @apply relative rounded-3xl border border-secondary/10 bg-white shadow-card transition-all duration-500;
+  }
+  .card-premium:hover {
+    @apply -translate-y-2 border-secondary/20 shadow-cardhover;
+  }
+
+  /* Gradient accent text (raw CSS — avoids @apply on custom bg utility) */
+  .gradient-text {
+    background: linear-gradient(135deg, #4f8275 0%, #3d6a5c 55%, #2f5649 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+  }
+
+  /* Light gradient text — for use on dark/green backgrounds (high contrast) */
+  .gradient-text-light {
+    background: linear-gradient(135deg, #ffffff 0%, #eef2d6 42%, #e4edb6 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .text-pretty {
+    text-wrap: pretty;
+  }
+
+  /* Subtle dot-grid background pattern */
+  .bg-dotgrid {
+    background-image: radial-gradient(rgba(61, 106, 92, 0.12) 1px, transparent 1px);
+    background-size: 22px 22px;
+  }
+
+  /* Fine line grid */
+  .bg-linegrid {
+    background-image:
+      linear-gradient(to right, rgba(61, 106, 92, 0.06) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(61, 106, 92, 0.06) 1px, transparent 1px);
+    background-size: 56px 56px;
+  }
+
+  .mask-fade-b {
+    -webkit-mask-image: linear-gradient(to bottom, black 60%, transparent 100%);
+    mask-image: linear-gradient(to bottom, black 60%, transparent 100%);
+  }
+
+  .shadow-soft-glow {
+    box-shadow: 0 0 60px -10px rgba(228, 237, 182, 0.5);
+  }
+
+  /* Subtle text shadow for legibility over imagery */
+  .text-shadow-soft {
+    text-shadow: 0 2px 18px rgba(36, 70, 64, 0.35);
+  }
+  .text-shadow-hero {
+    text-shadow: 0 4px 30px rgba(20, 40, 36, 0.45);
+  }
+
+  /* Dark halo so light text reads on glass over any imagery */
+  .text-shadow-glass {
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.55), 0 2px 14px rgba(0, 0, 0, 0.35);
+  }
+
+  /* Section vertical rhythm */
+  .section-y {
+    @apply py-20 sm:py-24 lg:py-28;
+  }
+
+  /* Reveal mask used by ImageReveal */
+  .clip-reveal {
+    clip-path: inset(0 0 0 0);
+  }
+}

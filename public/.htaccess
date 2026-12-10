@@ -1,0 +1,15 @@
+# Never serve environment files if one is placed in the web root.
+<FilesMatch "^\.env">
+    Require all denied
+</FilesMatch>
+
+# React Router: send page URLs (e.g. /contact) to index.html,
+# but leave real files and the /api mailer alone.
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /
+    RewriteCond %{REQUEST_URI} !^/api/
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule . /index.html [L]
+</IfModule>

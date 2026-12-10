@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="hg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4f8275"/>
+      <stop offset="0.55" stop-color="#3d6a5c"/>
+      <stop offset="1" stop-color="#2f5649"/>
+    </linearGradient>
+    <radialGradient id="hs" cx="0.78" cy="0.32" r="0.6">
+      <stop offset="0" stop-color="#e4edb6" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#e4edb6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#hg)"/>
+  <rect width="1600" height="900" fill="url(#hs)"/>
+  <!-- soft circles -->
+  <circle cx="1230" cy="240" r="320" fill="#e4edb6" opacity="0.10"/>
+  <circle cx="1380" cy="640" r="220" fill="#ffffff" opacity="0.06"/>
+  <circle cx="300" cy="760" r="260" fill="#e4edb6" opacity="0.08"/>
+  <!-- abstract caregiver + senior -->
+  <g opacity="0.9">
+    <circle cx="1120" cy="360" r="78" fill="#e4edb6"/>
+    <path d="M1040 620c0-66 36-120 80-120s80 54 80 120z" fill="#e4edb6"/>
+    <circle cx="980" cy="440" r="64" fill="#ffffff" opacity="0.92"/>
+    <path d="M900 660c0-54 30-100 70-100s70 46 70 100z" fill="#ffffff" opacity="0.92"/>
+    <path d="M980 504v64" stroke="#ffffff" stroke-width="10" stroke-linecap="round" opacity="0.6"/>
+    <path d="M980 504l40 22" stroke="#3d6a5c" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <!-- heart accent -->
+  <path d="M1120 300c-16-20-46-12-46 14 0 22 46 44 46 44s46-22 46-44c0-26-30-34-46-14z" fill="#3d6a5c" opacity="0.25"/>
+  <text x="80" y="850" fill="#ffffff" opacity="0.25" font-family="Poppins, sans-serif" font-size="28" font-weight="700">SeniorWatch® — Compassionate Senior Care</text>
+</svg>

@@ -1,0 +1,8 @@
+# Block direct web access to the form registry and the mail library.
+<FilesMatch "^forms\.config\.php$">
+    Require all denied
+</FilesMatch>
+
+RedirectMatch 403 ^/api/lib/
+
+Options -Indexes

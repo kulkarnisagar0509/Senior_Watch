@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="ag" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eef2d6"/>
+      <stop offset="1" stop-color="#d3e0a0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#ag)"/>
+  <circle cx="620" cy="150" r="120" fill="#3d6a5c" opacity="0.10"/>
+  <circle cx="160" cy="420" r="150" fill="#3d6a5c" opacity="0.08"/>
+  <!-- two figures -->
+  <g>
+    <circle cx="320" cy="200" r="64" fill="#3d6a5c"/>
+    <path d="M240 420c0-56 36-104 80-104s80 48 80 104z" fill="#3d6a5c"/>
+  </g>
+  <g>
+    <circle cx="500" cy="220" r="54" fill="#ffffff"/>
+    <path d="M430 410c0-48 30-90 70-90s70 42 70 90z" fill="#ffffff"/>
+  </g>
+  <!-- hands / heart -->
+  <path d="M400 300c-14-18-40-10-40 12 0 20 40 40 40 40s40-20 40-40c0-22-26-30-40-12z" fill="#3d6a5c" opacity="0.85"/>
+  <rect x="0" y="480" width="800" height="40" fill="#3d6a5c" opacity="0.12"/>
+  <text x="40" y="490" fill="#3d6a5c" opacity="0.5" font-family="Poppins, sans-serif" font-size="20" font-weight="700">38 Years of Dedicated Care</text>
+</svg>
