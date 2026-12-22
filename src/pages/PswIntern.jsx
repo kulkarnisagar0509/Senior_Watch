@@ -152,12 +152,6 @@ function Register() {
                 <FiPhone size={18} /> {company.phoneLocal}
               </a>
               <a
-                href={company.phoneTollFreeHref}
-                className="inline-flex items-center gap-2 rounded-full border border-white/40 px-7 py-3.5 text-base font-semibold text-white transition-colors hover:bg-white hover:text-secondary"
-              >
-                <FiPhone size={18} /> Toll Free {company.phoneTollFree}
-              </a>
-              <a
                 href={`mailto:${register.email}`}
                 className="inline-flex items-center gap-2 rounded-full border border-white/40 px-7 py-3.5 text-base font-semibold text-white transition-colors hover:bg-white hover:text-secondary"
               >

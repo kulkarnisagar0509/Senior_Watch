@@ -168,9 +168,6 @@ export default function Header() {
                   <a href={company.phoneLocalHref} className="flex items-center gap-2 hover:text-secondary">
                     <FiPhone /> {company.phoneLocal}
                   </a>
-                  <a href={company.phoneTollFreeHref} className="flex items-center gap-2 hover:text-secondary">
-                    <FiPhone /> {company.phoneTollFree}
-                  </a>
                 </div>
               </div>
             </motion.nav>

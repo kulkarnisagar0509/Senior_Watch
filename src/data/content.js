@@ -74,11 +74,9 @@ export const company = {
   footerAddressLine: '5 Duke Street',
   phoneLocal: '(506) 634-8906',
   phoneLocalHref: 'tel:+15066348906',
-  phoneTollFree: '1 (800) 561-2463',
-  phoneTollFreeHref: 'tel:+18005612463',
   fax: '(506) 633-2992',
-  email: 'train@seniorwatch.com',
-  emailHref: 'mailto:train@seniorwatch.com',
+  email: 'care@seniorwatch.com',
+  emailHref: 'mailto:care@seniorwatch.com',
   mapsHref: 'https://maps.google.com/?q=5+Duke+Street+Saint+John+NB+E2L+1M8',
   // Office locations — first entry is the head office
   branches: [
@@ -723,7 +721,7 @@ export const careersPage = {
     body: 'Senior Watch is always looking for compassionate, qualified, reliable, and trustworthy employees for a career in health care.',
     instructions:
       'If you are interested in joining our team of talented, dedicated professionals please e-mail your résumé and cover letter (in MS Word or PDF format) to:',
-    email: 'train@seniorwatch.com',
+    email: 'care@seniorwatch.com',
   },
 }
 
@@ -747,7 +745,7 @@ export const jobOpeningsPage = {
   jobBankHref: 'https://www.jobbank.gc.ca/jobsearch/jobsearch?fnm=21&loc=New+Brunswick',
   applyInstructions:
     'If you are interested in joining our team of talented, dedicated professionals please e-mail your résumé and cover letter (in MS Word or PDF format) to:',
-  email: 'train@seniorwatch.com',
+  email: 'care@seniorwatch.com',
   training: {
     eyebrow: 'Need Training?',
     heading: 'Turn your passion for elderly care into a rewarding profession',
@@ -903,7 +901,7 @@ export const servicesPage = {
     ],
     contactNote:
       'To sign up for this course or if you would like additional information, please feel free to contact us at:',
-    email: 'train@seniorwatch.com',
+    email: 'care@seniorwatch.com',
   },
 }
 
@@ -1094,7 +1092,7 @@ export const careEdPage = {
     ],
     contactLabel: 'Contact Heidi for further details',
     ctaNote: 'Email us for more details or schedules.',
-    email: 'train@seniorwatch.com',
+    email: 'care@seniorwatch.com',
   },
 }
 
@@ -1271,7 +1269,7 @@ export const footCarePage = {
   register: {
     heading: 'To REGISTER or for more information, contact',
     who: 'Heidi at the Care-Ed Learning Centre',
-    email: 'train@seniorwatch.com',
+    email: 'care@seniorwatch.com',
   },
   comments: {
     heading: 'Participants Comments',
@@ -1324,7 +1322,7 @@ export const pswInternPage = {
   register: {
     heading: 'For more information & to register',
     who: 'Contact Heidi',
-    email: 'train@seniorwatch.com',
+    email: 'care@seniorwatch.com',
   },
 }
 

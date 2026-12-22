@@ -69,16 +69,6 @@ function ContactHeidi({ variant = 'light' }) {
         >
           <FiPhone size={15} /> {company.phoneLocal}
         </a>
-        <a
-          href={company.phoneTollFreeHref}
-          className={`inline-flex items-center gap-2 rounded-full border px-4 py-2.5 text-sm font-semibold transition-colors ${
-            dark
-              ? 'border-white/30 text-white hover:bg-white/10'
-              : 'border-secondary/25 text-secondary hover:bg-secondary hover:text-white'
-          }`}
-        >
-          <FiPhone size={15} /> Toll Free {company.phoneTollFree}
-        </a>
       </div>
       <a
         href={company.emailHref}

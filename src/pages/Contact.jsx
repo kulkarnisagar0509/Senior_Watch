@@ -81,13 +81,6 @@ function ContactInfo() {
               {company.phoneLocal}
             </span>
           </a>
-          <a href={company.phoneTollFreeHref} className="flex items-center gap-3 transition-colors hover:text-secondary">
-            <FiPhone className="shrink-0 text-secondary" size={16} />
-            <span>
-              <span className="text-ink-soft">Toll Free: </span>
-              {company.phoneTollFree}
-            </span>
-          </a>
           <p className="flex items-center gap-3">
             <FiPrinter className="shrink-0 text-secondary" size={16} />
             <span>
@@ -407,12 +400,6 @@ function ClosingCTA() {
                   className="inline-flex items-center gap-2 rounded-full bg-white px-8 py-4 text-base font-semibold text-secondary shadow-soft transition-all hover:shadow-glow"
                 >
                   <FiPhone size={18} /> {company.phoneLocal}
-                </a>
-                <a
-                  href={company.phoneTollFreeHref}
-                  className="inline-flex items-center gap-2 rounded-full border border-white/40 px-8 py-4 text-base font-semibold text-white transition-colors hover:bg-white hover:text-secondary"
-                >
-                  <FiPhone size={18} /> Toll Free {company.phoneTollFree}
                 </a>
               </div>
             </div>

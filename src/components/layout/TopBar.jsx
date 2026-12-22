@@ -32,13 +32,6 @@ export default function TopBar() {
             <FiPhone className="shrink-0" />
             <span>{company.phoneLocal}</span>
           </a>
-          <a
-            href={company.phoneTollFreeHref}
-            className="inline-flex items-center gap-2 transition-colors hover:text-secondary-hover focus-ring rounded"
-          >
-            <FiPhone className="shrink-0" />
-            <span>{company.phoneTollFree}</span>
-          </a>
         </div>
       </div>
     </div>

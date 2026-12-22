@@ -81,12 +81,6 @@ export default function Footer() {
                 </a>
               </li>
               <li>
-                <a href={company.phoneTollFreeHref} className="flex items-center gap-3 transition-colors hover:text-white">
-                  <FiPhone className="shrink-0 text-primary" />
-                  {company.phoneTollFree}
-                </a>
-              </li>
-              <li>
                 <a href={company.emailHref} className="flex items-center gap-3 transition-colors hover:text-white">
                   <FiMail className="shrink-0 text-primary" />
                   {company.email}
