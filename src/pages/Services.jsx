@@ -111,11 +111,11 @@ function ServicesGrid() {
           />
         </Reveal>
 
-        <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-14 grid gap-6 sm:grid-cols-2 xl:grid-cols-4">
           {services.map((s, i) => {
             const Icon = s.icon
             return (
-              <Reveal variant="up" delay={(i % 3) * 0.05} key={s.title}>
+              <Reveal variant="up" delay={(i % 4) * 0.05} key={s.title}>
                 <div className="card-premium group h-full p-7">
                   <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-primary text-secondary transition-colors duration-300 group-hover:bg-brand-gradient group-hover:text-white">
                     <Icon size={22} />

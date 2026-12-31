@@ -37,6 +37,11 @@ import {
   FiBriefcase,
   FiMic,
   FiGlobe,
+  FiSmile,
+  FiBell,
+  FiTool,
+  FiTruck,
+  FiPlusSquare,
 } from 'react-icons/fi'
 
 /* ------------------------------------------------------------------ */
@@ -801,34 +806,84 @@ export const servicesPage = {
   },
   services: [
     {
-      icon: FiActivity,
-      title: 'Care for Your Feet — Foot Care Nurses',
-      body: 'Trained RN/LPN Foot Care Nurses in Foot Care Management treat calluses, corns, and thickened nails, at a Senior Watch Clinic, in special care homes or hospital settings. Blue Cross and Veterans Affairs Canada Health Identification cards are accepted.',
+      icon: FiClock,
+      title: '24/7 Care Services',
+      body: 'Providing round-the-clock care and support to seniors, ensuring assistance is available whenever they need it, day or night.',
     },
     {
       icon: FiZap,
-      title: "Emergency Services — RN’s / PSW’s",
-      body: 'Emergency services at home or in the hospital for short term assignments. Eligible insurance claims are processed for private insurance, Blue Cross. (Veterans Affairs will not cover “emergency” services!)',
+      title: 'Emergency RN/LPN/PSW Services',
+      body: 'Providing emergency nursing and personal support services to seniors who require immediate care and assistance.',
     },
     {
       icon: FiUsers,
-      title: 'Personal Support Workers',
-      body: 'We strive to give seniors a quality lifestyle. Personal Support Workers provide attendant care, light housekeeping, and meal preparation. Incorporated into these activities is the promotion of wellness and the encouragement to engage in activities that will help enhance the client’s health, promote socialization and support an independent lifestyle (prevention). They also assist clients in regaining optimal functioning (rehabilitation) and encourage others as they adapt to lost functions (habilitation). Senior Watch caregivers also provide compassionate end-of-life care (palliative care).',
+      title: 'Licensed Registered Nurses, Licensed Practical Nurses and Personal Support Workers',
+      body: 'Providing professional nursing and personal support services through licensed Registered Nurses (RNs), Licensed Practical Nurses (LPNs), and Personal Support Workers (PSWs) to meet seniors’ individual care needs.',
     },
     {
-      icon: FiPhone,
-      title: 'Phone Monitoring',
-      body: "A qualified RN may monitor the client's physical condition, medication administration, nutrition, mental status and safety.",
-    },
-    {
-      icon: FiDroplet,
-      title: 'Bath Only Services',
-      body: 'Seniors who have remained independent may need a little help getting in & out of the bath. This service allows them to remain independent & safe!',
+      icon: FiActivity,
+      title: 'Certified Foot Care Services',
+      body: 'Providing professional foot care services, including corn and callus treatment, delivered by a certified foot care nurse to help seniors maintain healthy feet and proper foot hygiene.',
     },
     {
       icon: FiMessageSquare,
-      title: 'Confidential Consultation',
-      body: 'Selecting the right service can make a big difference. A key factor in providing families with a quality service is listening to customer needs and tailoring service to meet those needs. A Senior Watch® professional will help you access appropriate resources including Life Assure Medical Alert Systems, Dept. of Social Development assistance, Long Term Care, Veterans Affairs and Insurance plans.',
+      title: 'Companionship Services',
+      body: 'Offering friendly companionship, conversation, and social interaction to reduce loneliness and support seniors’ emotional well-being.',
+    },
+    {
+      icon: FiSmile,
+      title: 'In-Hospital Companionship',
+      body: 'Providing companionship and support to seniors during hospital stays, helping them maintain their self-worth and decrease anxiety.',
+    },
+    {
+      icon: FiCoffee,
+      title: 'Meal Preparation',
+      body: 'Assisting seniors with meal planning and preparation to ensure they have nutritious meals in accordance with Canada’s Food Guide.',
+    },
+    {
+      icon: FiHome,
+      title: 'Light Housekeeping',
+      body: 'Helping seniors maintain a clean, comfortable, and organized living environment through everyday household cleaning and assistance.',
+    },
+    {
+      icon: FiDroplet,
+      title: 'Bathing and Dressing Assistance',
+      body: 'Providing personal care assistance with bathing, grooming, dressing, and daily hygiene while maintaining dignity and privacy.',
+    },
+    {
+      icon: FiRefreshCw,
+      title: 'Respite Care',
+      body: 'Offering temporary care and support for seniors, giving family members and primary caregivers time to rest and attend to their personal needs.',
+    },
+    {
+      icon: FiBell,
+      title: 'Medical Alert System',
+      body: 'Providing access to medical alert solutions that help seniors request assistance during emergencies and improve their safety and independence.',
+    },
+    {
+      icon: FiAlertTriangle,
+      title: 'Fall Risk Assessment',
+      body: 'Assessing fall risks and identifying safety concerns to help seniors maintain a safe living environment and reduce the risk of falls.',
+    },
+    {
+      icon: FiTool,
+      title: 'Adaptive Tool Assessment',
+      body: 'Evaluating seniors’ daily living needs and recommending suitable adaptive tools and equipment to support mobility, comfort, and independence.',
+    },
+    {
+      icon: FiTruck,
+      title: 'Transportation Services',
+      body: 'Assisting seniors with transportation needs, helping them travel to appointments, errands, and other essential destinations.',
+    },
+    {
+      icon: FiPlusSquare,
+      title: 'In-Home Professional Medical Services',
+      body: 'Offering professional medical services at home through the assistance of a multidisciplinary healthcare team to help seniors maintain and manage their healthcare needs.',
+    },
+    {
+      icon: FiHeart,
+      title: 'Palliative Care',
+      body: 'Providing compassionate care to seniors on their end-of-life journey while supporting their families during this difficult time.',
     },
   ],
   consultations: {
